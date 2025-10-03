@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "image": "headphone.jpg",
+    "price": 99.99,
+    "description": "High quality wireless headphones with noise cancellation.",
+    "rating": 4.5,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch",
+    "image": "smartWatch.jpg",
+    "price": 199.99,
+    "description": "Track your fitness and stay connected on the go.",
+    "rating": 4.7,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 3,
+    "title": "Bluetooth Speaker",
+    "image": "speaker.jpg",
+    "price": 49.99,
+    "description": "Portable speaker with excellent sound quality.",
+    "rating": 4.3,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 4,
+    "title": "Laptop Backpack",
+    "image": "backpack.jpg",
+    "price": 59.99,
+    "description": "Durable backpack with padded compartments for laptops.",
+    "rating": 4.6,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 5,
+    "title": "Gaming Mouse",
+    "image": "gamingmouse.jpg",
+    "price": 39.99,
+    "description": "Ergonomic gaming mouse with customizable RGB lighting.",
+    "rating": 4.4,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 6,
+    "title": "Mechanical Keyboard",
+    "image": "keyboard.jpg",
+    "price": 89.99,
+    "description": "Mechanical keyboard with tactile switches and backlight.",
+    "rating": 4.8,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 7,
+    "title": "USB-C Hub",
+    "image": "usbHub.jpg",
+    "price": 29.99,
+    "description": "Multi-port USB-C hub with HDMI, USB 3.0, and card reader.",
+    "rating": 4.2,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 8,
+    "title": "Wireless Charger",
+    "image": "charger.jpg",
+    "price": 25.99,
+    "description": "Fast wireless charger compatible with all Qi devices.",
+    "rating": 4.5,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 9,
+    "title": "4K Monitor",
+    "image": "monitor.jpg",
+    "price": 299.99,
+    "description": "27-inch 4K UHD monitor with ultra-thin bezel and HDR.",
+    "rating": 4.6,
+    "action": "Add to Cart",
+    "quantity": 1
+  },
+  {
+    "id": 10,
+    "title": "External Hard Drive",
+    "image": "hardDrive.jpg",
+    "price": 79.99,
+    "description": "2TB portable external hard drive with USB 3.1 support.",
+    "rating": 4.4,
+    "action": "Add to Cart",
+    "quantity": 1
+  }
+]
